@@ -144,7 +144,7 @@ public class Strategy_base extends Strategy {
 								addOrder(1 - plat.fighter[i], i, 0);
 								plat.update[1 - plat.fighter[i]][i] = 0;
 							}
-							// Don't do any fucking change color
+							// Keep the current color.
 							if (countfr != 0) {
 								if (plat.update[plat.fighter[i]][i] != 0) {
 									addOrder(plat.fighter[i], i, 0);
@@ -162,7 +162,7 @@ public class Strategy_base extends Strategy {
 								addOrder(1 - plat.fighter[i], i, 2);
 								plat.update[1 - plat.fighter[i]][i] = 2;
 							}
-							// Don't do any fucking change color
+							// Keep the current color.
 							if (countfl != 0) {
 								if (plat.update[plat.fighter[i]][i] != 2) {
 									addOrder(plat.fighter[i], i, 2);
@@ -182,7 +182,7 @@ public class Strategy_base extends Strategy {
 				// ------------------------------------------------------------------
 				else if (counta == 0 && countc == 0) {
 					// change no fighter needed
-					// TODO SOME SHIT HERE TOO DONT CHANGE COLOR
+					// Keep the current color.
 					// 2
 					if (countd >= 1) {
 						if (plat.update[1 - plat.fighter[i]][i] != 1) {
@@ -190,7 +190,7 @@ public class Strategy_base extends Strategy {
 							plat.update[1 - plat.fighter[i]][i] = 1;
 						}
 					}
-					// just move an idiot fighter
+					// Move one fighter.
 					else {
 						for (int j : acountnf) {
 							addOrder(j, plat.fighter[i]);
@@ -575,7 +575,7 @@ public class Strategy_base extends Strategy {
 										return;
 
 									} else {
-										// TODO shit 0!?
+
 										if (plat.power[j] < 8 || (plat.opPower.size() != 0
 												&& plat.power[j] >= (double) plat.pr * (double) plat.opPower.get(0))) {
 											move(j);
@@ -614,14 +614,14 @@ public class Strategy_base extends Strategy {
 								}
 							} else {
 								// TODO expand here: nothing
-								// TODO some times eat shit
+
 								{
 									if (plat.update[bb][i] == 1) {
 										move(j);
 										return;
 
 									} else {
-										// TODO shit 0!?
+
 										if (plat.power[j] < 8 || (plat.opPower.size() != 0
 												&& plat.power[j] >= (double) plat.pr * (double) plat.opPower.get(0))) {
 											move(j);
@@ -725,7 +725,7 @@ public class Strategy_base extends Strategy {
 								move(j);
 								return;
 							} else {
-								// TODO some times eat shit
+
 								if (plat.turn < 5) {
 									move(j);
 									return;
@@ -754,7 +754,7 @@ public class Strategy_base extends Strategy {
 								move(j);
 								return;
 							} else {
-								// TODO some times eat shit
+
 								if (plat.turn < 5) {
 									move(j);
 									return;
@@ -783,7 +783,7 @@ public class Strategy_base extends Strategy {
 					} else {
 						// ALWAYS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 						// HERE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-						// TODO some times eat shit
+
 						// if it was early and too much safeF
 						// if it was not early and safe
 						System.out.println("K WAS XXX-");

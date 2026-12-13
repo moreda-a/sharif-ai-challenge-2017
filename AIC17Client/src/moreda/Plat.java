@@ -115,7 +115,7 @@ public class Plat {
 		qKillScore = world.getConstants().getKillQueenScore();
 		updateCost = world.getConstants().getUpdateCost();
 		totalTurn = world.getTotalTurns();
-		pr = world.getConstants().getPowerRatio();// TODO wTF
+		pr = world.getConstants().getPowerRatio();
 		goodForFood = fFoodScore - fKillScore;
 		change = world.getConstants().getChangeTypeLimit();
 
