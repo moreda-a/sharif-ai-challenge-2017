@@ -6,4 +6,4 @@ The [Java client](AIC17Client/src/client/AI.java) registers two processors. The 
 
 Start with [`Strategy_base`](AIC17Client/src/moreda/strategies/Strategy_base.java) for the decision rules and [`Plat`](AIC17Client/src/moreda/Plat.java) for the game state. A live match requires the 2017 server and client protocol.
 
-Other seasons · [2016](https://github.com/moreda-a/AIC2016) · [2018](https://github.com/moreda-a/AIC2018) · [2019](https://github.com/moreda-a/AIC2019)
+Other seasons · [2016](https://github.com/moreda-a/sharif-ai-challenge-2016) · [2018](https://github.com/moreda-a/sharif-ai-challenge-2018) · [2019](https://github.com/moreda-a/sharif-ai-challenge-2019)
